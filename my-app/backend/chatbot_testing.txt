@@ -1,0 +1,29 @@
+# Needs vs Wants
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How do I differentiate between needs and wants in my budget?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What’s the difference between essential and discretionary spending?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How can I balance my essential expenses with fun activities?"}'
+
+# Saving
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What are some practical ways to save money each month?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How much of my income should I save for an emergency fund?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "Can you suggest strategies to build my savings?"}'
+
+# Budgeting
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What’s the best way to create a monthly budget?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How should I allocate my income for spending and saving?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "Is the 50/30/20 budgeting rule effective?"}'
+
+# Investing
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How do I start investing with a small amount of money?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What are some ways to diversify my investment portfolio?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "Should I invest all my money in one stock?"}'
+
+# Debt
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What’s the fastest way to pay off my credit card debt?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "Should I use the snowball or avalanche method for loans?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How can I manage multiple debts effectively?"}'
+
+# General
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What are the best financial habits to develop?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "How can I improve my overall financial health?"}'
+curl -X POST http://localhost:5000/chat -H "Content-Type: application/json" -d '{"message": "What should I focus on to achieve financial independence?"}'

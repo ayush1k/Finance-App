@@ -1,0 +1,12 @@
+.hero-section, .cta-section {
+    padding: 40px 0;
+  }
+  
+  .hero-section h2, .cta-section h3 {
+    font-weight: bold;
+  }
+  
+  .shadow-lg {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
